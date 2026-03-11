@@ -1,0 +1,16 @@
+{
+  "name": "daily-grind-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"No tests configured yet\" && exit 0"
+  },
+  "keywords": [],
+  "author": "The Daily Grind Dev Team",
+  "license": "ISC",
+  "description": "A simple Node.js/Express web server for The Daily Grind coffee shop",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
